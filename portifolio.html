@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio | Claudio Nascimento</title>
+  <style>
+    /* ======= ESTILO GERAL ======= */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    h1, h2, h3 {
+      color: #38bdf8;
+    }
+
+    header {
+      background: #1e293b;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    nav ul li a:hover {
+      color: #facc15;
+      transition: 0.3s;
+    }
+
+    /* ======= SEÇÃO DE INTRODUÇÃO ======= */
+    .intro {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 3rem 2rem;
+      gap: 2rem;
+      background: #0f172a;
+    }
+
+    .intro img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #38bdf8;
+    }
+
+    .intro-text {
+      max-width: 600px;
+    }
+
+    .intro-text h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .intro-text p {
+      color: #cbd5e1;
+    }
+
+    /* ======= HABILIDADES ======= */
+    .skills {
+      padding: 3rem 2rem;
+      background: #1e293b;
+    }
+
+    .skills h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .skills-list {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .skill {
+      background: #0f172a;
+      padding: 1rem 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+      transition: transform 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.05);
+    }
+
+    /* ======= EXPERIÊNCIAS ======= */
+    .experience {
+      padding: 3rem 2rem;
+    }
+
+    .experience h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .exp-item {
+      background: #1e293b;
+      margin: 1rem auto;
+      padding: 1.5rem;
+      border-radius: 10px;
+      max-width: 700px;
+    }
+
+    /* ======= CONTATO ======= */
+    .contact {
+      padding: 3rem 2rem;
+      background: #0f172a;
+    }
+
+    .contact h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .contact-info {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .contact-form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      background: #38bdf8;
+      color: #0f172a;
+      padding: 0.8rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #facc15;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #1e293b;
+      color: #94a3b8;
+    }
+
+    /* ======= RESPONSIVIDADE ======= */
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+      }
+
+      .menu-toggle {
+        display: block;
+        cursor: pointer;
+      }
+
+      .active {
+        display: flex;
+      }
+
+      .intro {
+        flex-direction: column;
+      }
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Claudio Nascimento</h1>
+    <span class="menu-toggle">☰</span>
+    <nav>
+      <ul>
+        <li><a href="#intro">Início</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#experience">Experiências</a></li>
+        <li><a href="#contact">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="intro" class="intro">
+    <img src="professional.png" alt="Foto de perfil" />
+    <div class="intro-text">
+      <h1>Olá, sou Claudio Nascimento 👋</h1>
+      <h3>Desenvolvedor Júnior</h3>
+      <p>
+        Nascido em 13/10/2000, sou apaixonado por tecnologia e desenvolvimento web.
+        Tenho experiência com HTML e CSS e estou sempre aprendendo novas ferramentas para crescer como desenvolvedor.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>💡 Habilidades</h2>
+    <div class="skills-list">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript (básico)</div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <h2>💼 Experiências</h2>
+    <div class="exp-item">
+      <h3>Desenvolvedor Júnior - Google</h3>
+      <p>Trabalhei no Google, contribuindo em projetos voltados para performance e usabilidade de interfaces web.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>📬 Contato</h2>
+    <div class="contact-info">
+      <p><strong>Telefone:</strong> (71) 99900-9100</p>
+      <p><strong>Email:</strong> c7ixtecnologias@outloook.com</p>
+      <p>
+        <a href="#">LinkedIn</a> | 
+        <a href="#">GitHub</a> | 
+        <a href="#">Instagram</a>
+      </p>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Seu nome" required />
+      <input type="email" placeholder="Seu email" required />
+      <textarea placeholder="Sua mensagem" rows="5" required></textarea>
+      <button type="submit">Enviar Mensagem</button>
+    </form>
+  </section>
+
+  <footer>
+    © 2025 Claudio Nascimento — Todos os direitos reservados.
+  </footer>
+
+  <script>
+    // Menu responsivo
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navUl = document.querySelector('nav ul');
+
+    menuToggle.addEventListener('click', () => {
+      navUl.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
